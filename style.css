@@ -1,0 +1,21 @@
+#count{
+    text-align: center;
+    font-size: 5em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+div{
+    text-align: center;
+}
+.btn{
+    padding: 10px 20px;
+    background-color: rgb(76, 174, 249);
+    cursor: pointer;
+    color: white;
+}
+body{
+    background-color: antiquewhite;
+}
+.btn:hover{
+    background-color: rgb(22, 22, 250);
+}
